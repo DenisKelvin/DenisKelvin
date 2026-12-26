@@ -21,4 +21,4 @@ Sou estudante de tecnologia, realizei alguns bootcamps em 2025/26, como AWS Re-S
 
 ---
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DenisKelvin&show_icons=true&theme=default)](https://github.com/DenisKelvin)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=DenisKelvin&show_icons=true&theme=default)](https://github.com/DenisKelvin)
