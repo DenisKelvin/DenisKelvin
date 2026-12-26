@@ -1,4 +1,4 @@
-### Olá, eu sou o [Denis Kelvin 👋🏽
+### Olá, eu sou o Denis Kelvin 👋🏽
 
 Sou estudante de tecnologia, realizei alguns bootcamps em 2025/26, como AWS Re-Start e Desenvlovimento Web na Proz. Atualmente sou aprendiz na Da terrinha Alimentos atuando no setor de Dados
 
