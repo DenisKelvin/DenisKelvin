@@ -1,6 +1,6 @@
 ### Olá, eu sou o Denis Kelvin 👋🏽
 
-Sou estudante de tecnologia, realizei alguns bootcamps em 2025/26, como AWS Re-Start e Desenvlovimento Web na Proz. Atualmente sou aprendiz na Da terrinha Alimentos atuando no setor de Dados
+Sou estudante de tecnologia, realizei alguns bootcamps em 2025/26, como AWS Re-Start e Desenvlovimento Web na Proz. Atualmente sou Jovem Aprendiz na Da terrinha Alimentos atuando no setor de Dados
 
 - 🌱 Atualmente estudando / trabalhando com **PowerBi** e **PostgreSQL**
 - 📫 Como falar comigo: **kelvinlima.lima06@gmail.com** ou **https://www.linkedin.com/in/deniskelvin**
