@@ -1,16 +1,16 @@
-## Hi there 👋
+### Olá, eu sou o [Denis Kelvin] 👋🏽
 
-<!--
-**DenisKelvin/DenisKelvin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[Sou estudante de tecnologia, realizei alguns bootcamps em 2025/26, como AWS Re-Start e Desenvlovimento Web na Proz. Atualmente sou aprendiz na Da terrinha Alimentos atuando no setor de Dados]
 
-Here are some ideas to get you started:
+- 🌱 Atualmente estudando / trabalhando com **PowerBi** e **PostgreeSQL**
+- 📫 Como falar comigo: **kelvinlima.lima06@gmail.com** ou **https://www.linkedin.com/in/deniskelvin?utm_source=share_via&utm_content=profile&utm_medium=member_android*
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+#### Tecnologias e Ferramentas
+
+`HTML` `CSS` `JavaScript` `Python` `Git` `GitHub` `PostgreeSQL` `PowerBI`
+
+---
+
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=DenisKelvin&show_icons=true&theme=default)](https://github.com/DenisKelvin)
